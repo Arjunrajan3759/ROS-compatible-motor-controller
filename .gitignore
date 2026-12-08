@@ -1,0 +1,16 @@
+/out/*
+!/out/release/
+*-backups/
+*.bak
+*.kicad_prl
+_autosave-*
+fp-info-cache
+~*.lck
+*.lck
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+Desktop.ini

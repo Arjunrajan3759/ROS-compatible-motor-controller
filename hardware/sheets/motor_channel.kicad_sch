@@ -1,0 +1,7 @@
+(kicad_sch (version 20250114) (generator "rosmc_bootstrap")
+  (uuid "30cebb91-c998-5d28-9422-f7d757420c63") (paper "A4")
+  (title_block (title "ROSMC - motor_channel") (rev "A1"))
+  (lib_symbols)
+  (text "Ports (planned): VMOTOR, PWM, DIR, EN_GATED, ENC_A, ENC_B, ISENSE, nFAULT. Rails: 3V3, 5V_SYS,\nGND." (at 30 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "59cf2cc7-2caa-5dc0-aa62-3e3811046007"))
+  (embedded_fonts no)
+)

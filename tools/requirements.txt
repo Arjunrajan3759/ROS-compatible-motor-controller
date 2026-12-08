@@ -1,0 +1,2 @@
+# No third-party dependencies. Runtime: Python 3 (validated with 3.13.7).
+# No packages to pin; all checks use the Python standard library.

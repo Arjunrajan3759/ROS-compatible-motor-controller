@@ -1,0 +1,7 @@
+(kicad_sch (version 20250114) (generator "rosmc_bootstrap")
+  (uuid "8d6b2601-c493-511e-a987-43b9f9320688") (paper "A4")
+  (title_block (title "ROSMC - safety") (rev "A1"))
+  (lib_symbols)
+  (text "Ports (planned): MCU_EN, WDI, ESTOP_OK, WDOG_OK, EN_GATED. Rails: 3V3, GND." (at 30 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "37a8755b-148b-54b3-a92c-0afc7541acfc"))
+  (embedded_fonts no)
+)

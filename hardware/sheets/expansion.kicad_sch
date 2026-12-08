@@ -1,0 +1,7 @@
+(kicad_sch (version 20250114) (generator "rosmc_bootstrap")
+  (uuid "3d7a35e5-3cd1-504d-a732-5fc81aa1ed2d") (paper "A4")
+  (title_block (title "ROSMC - expansion") (rev "A1"))
+  (lib_symbols)
+  (text "Ports (planned): I2C_SDA, I2C_SCL, EXP_TX, EXP_RX, EXP_IO1..EXP_IO6. Rails: 3V3, 5V_SYS, GND." (at 30 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "51cd2939-b763-59ee-af03-c8696dac3191"))
+  (embedded_fonts no)
+)

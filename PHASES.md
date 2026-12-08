@@ -8,7 +8,7 @@ tests in `TESTS.md` pass and results are logged in `docs/test_results/phase<N>.m
 
 | # | Phase | Status | Tests | Closed on |
 |---|---|---|---|---|
-| 1 | Bootstrap and tooling | TODO | T1.* | |
+| 1 | Bootstrap and tooling | DONE | T1.1–T1.5 PASS; docs/test_results/phase1.md | 2026-12-08 |
 | 2 | Part selection, libraries, pin map | TODO | T2.* | |
 | 3 | Power schematics (`power_input`, `logic_power`) | TODO | T3.* | |
 | 4 | MCU and expansion schematics | TODO | T4.* | |
