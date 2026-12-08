@@ -1,0 +1,7 @@
+(kicad_sch (version 20250114) (generator "rosmc_bootstrap")
+  (uuid "48f32576-6925-56e1-8b2b-d8db52ca9233") (paper "A4")
+  (title_block (title "ROSMC - power_input") (rev "A1"))
+  (lib_symbols)
+  (text "Ports: VMOTOR. Rails/local: GND, VIN_RAW." (at 30 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "688f7e2b-8361-57b1-8927-6fbc9ae2314f"))
+  (embedded_fonts no)
+)

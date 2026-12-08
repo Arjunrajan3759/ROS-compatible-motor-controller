@@ -1,0 +1,7 @@
+(kicad_sch (version 20250114) (generator "rosmc_bootstrap")
+  (uuid "8c501be1-1533-50f5-95a6-42cefd69a31a") (paper "A4")
+  (title_block (title "ROSMC - sensors") (rev "A1"))
+  (lib_symbols)
+  (text "Ports (planned): VMOTOR, I2C_SDA, I2C_SCL, IMU_INT, VBAT_ADC. Rails: 3V3, GND." (at 30 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3c6ccb0a-f331-5668-8c2f-536abfbfab64"))
+  (embedded_fonts no)
+)

@@ -1,0 +1,7 @@
+(kicad_sch (version 20250114) (generator "rosmc_bootstrap")
+  (uuid "4ee7f15a-26d9-53dd-beb5-2429b36322b3") (paper "A4")
+  (title_block (title "ROSMC - logic_power") (rev "A1"))
+  (lib_symbols)
+  (text "Ports (planned): VMOTOR, VBUS_IN. Rails: GND, 5V_SYS, 3V3; VBUS local." (at 30 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c9606d27-a6a4-59c6-a09b-4bc855af9a80"))
+  (embedded_fonts no)
+)

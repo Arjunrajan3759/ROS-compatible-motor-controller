@@ -1,0 +1,7 @@
+(kicad_sch (version 20250114) (generator "rosmc_bootstrap")
+  (uuid "230b0e62-fe46-5332-99f8-484acd7032d9") (paper "A4")
+  (title_block (title "ROSMC - mcu_comms") (rev "A1"))
+  (lib_symbols)
+  (text "Ports (planned): M1_PWM, M1_DIR, M2_PWM, M2_DIR, M1_ENCA, M1_ENCB, M2_ENCA, M2_ENCB, M1_ISENSE,\nM2_ISENSE, M1_nFAULT, M2_nFAULT, MCU_EN, WDI, ESTOP_OK, WDOG_OK, I2C_SDA, I2C_SCL, IMU_INT,\nVBAT_ADC, EXP_TX, EXP_RX, EXP_IO1..EXP_IO6, VBUS_IN. Rails: 3V3, 5V_SYS, GND; VBUS local." (at 30 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2445e477-36d8-54d9-a68d-8fad3419e292"))
+  (embedded_fonts no)
+)
